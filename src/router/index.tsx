@@ -5,19 +5,28 @@ import Docs from '../pages/Docs';
 import About from '../pages/About';
 import NotFound from '../pages/NotFound';
 
-// 路由映射表
-const ROUTES: Record<string, React.ComponentType> = {
+interface RouterProps {
+  searchKeyword: string;
+}
+
+// 路由映射表（Home 需要额外 props，单独处理）
+const ROUTES: Record<string, React.ComponentType<any>> = {
   '/': Home,
   '/download': Download,
   '/docs': Docs,
   '/about': About,
 };
 
-function Router() {
+function Router({ searchKeyword }: RouterProps) {
   const path = useHashRoute();
   
   // 根据路径找到对应组件，找不到则显示 404
   const PageComponent = ROUTES[path] || NotFound;
+  
+  // Home 页面需要传 searchKeyword，其他页面不需要
+  if (path === '/') {
+    return <Home searchKeyword={searchKeyword} />;
+  }
   
   return <PageComponent />;
 }
