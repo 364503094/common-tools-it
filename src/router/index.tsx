@@ -3,6 +3,7 @@ import Home from '../pages/Home';
 import Download from '../pages/Download';
 import Docs from '../pages/Docs';
 import About from '../pages/About';
+import JsonTool from '../pages/JsonTool';
 import NotFound from '../pages/NotFound';
 
 interface RouterProps {
@@ -15,6 +16,8 @@ const ROUTES: Record<string, React.ComponentType<any>> = {
   '/download': Download,
   '/docs': Docs,
   '/about': About,
+  '/tool/json': JsonTool,
+
 };
 
 function Router({ searchKeyword }: RouterProps) {

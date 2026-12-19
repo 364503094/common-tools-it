@@ -32,13 +32,14 @@ function Home({ searchKeyword }: HomeProps) {
         
         <div className="tool-grid">
           {filteredTools.map((tool) => (
-            <div key={tool.url} className="tool-card">
+            //div标签 改成 a标签，href引入跳转页面url
+            <a key={tool.url} href={tool.url} className="tool-card"> 
               <div className="tool-name">
                 {tool.name}
                 {tool.tag && <span className="tool-tag">{tool.tag}</span>}
               </div>
               <div className="tool-desc">{tool.desc}</div>
-            </div>
+            </a>
           ))}
         </div>
         
