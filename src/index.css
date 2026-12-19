@@ -816,3 +816,194 @@ a {
   font-family: 'Courier New', monospace;
   color: #333;
 }
+
+/* Markdown 工具样式 */
+.markdown-tool-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 120px); /* 减去头部和边距高度 */
+}
+
+.md-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: #f5f5f5;
+  border: 1px solid #d9d9d9;
+  border-bottom: none;
+  border-radius: 4px 4px 0 0;
+}
+
+.md-toolbar-left, .md-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.md-view-switch {
+  display: flex;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.md-view-switch button {
+  padding: 6px 16px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+  transition: all 0.2s;
+}
+
+.md-view-switch button.active {
+  background-color: #1890ff;
+  color: white;
+}
+
+.md-word-count {
+  font-size: 13px;
+  color: #666;
+}
+
+.md-workspace {
+  display: flex;
+  flex: 1;
+  border: 1px solid #d9d9d9;
+  border-radius: 0 0 4px 4px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.md-mode-split .md-editor-pane,
+.md-mode-split .md-preview-pane {
+  width: 50%;
+}
+
+.md-mode-edit .md-editor-pane {
+  width: 100%;
+}
+
+.md-mode-preview .md-preview-pane {
+  width: 100%;
+}
+
+.md-editor-pane, .md-preview-pane {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e8e8e8;
+  overflow: hidden;
+}
+
+.md-preview-pane {
+  border-right: none;
+}
+
+.md-pane-header {
+  padding: 8px 16px;
+  background-color: #fafafa;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 13px;
+  font-weight: 500;
+  color: #666;
+}
+
+.md-textarea {
+  flex: 1;
+  padding: 16px;
+  border: none;
+  resize: none;
+  outline: none;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.md-preview-content {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  line-height: 1.6;
+}
+
+/* Markdown 渲染内容样式 (GitHub 风格简化版) */
+.markdown-body h1, .markdown-body h2 {
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: 0.3em;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.markdown-body h3, .markdown-body h4 {
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.markdown-body code {
+  background-color: rgba(27, 31, 35, 0.05);
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 85%;
+}
+
+.markdown-body pre {
+  background-color: #f6f8fa;
+  padding: 16px;
+  overflow: auto;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.markdown-body pre code {
+  background: transparent;
+  padding: 0;
+  font-size: 100%;
+}
+
+.markdown-body blockquote {
+  padding: 0 1em;
+  color: #6a737d;
+  border-left: 0.25em solid #dfe2e5;
+  margin: 0 0 16px 0;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.markdown-body table th, .markdown-body table td {
+  padding: 6px 13px;
+  border: 1px solid #dfe2e5;
+}
+
+.markdown-body table tr {
+  background-color: #fff;
+  border-top: 1px solid #c6cbd1;
+}
+
+.markdown-body table tr:nth-child(2n) {
+  background-color: #f6f8fa;
+}
+
+.markdown-body img {
+  max-width: 100%;
+  box-sizing: content-box;
+}
+
+.markdown-body ul, .markdown-body ol {
+  padding-left: 2em;
+  margin-bottom: 16px;
+}
+
+/* 任务列表样式 */
+.markdown-body input[type="checkbox"] {
+  margin-right: 6px;
+}
