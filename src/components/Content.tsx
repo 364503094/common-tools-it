@@ -1,3 +1,5 @@
+import { TOOL_LIST } from '../config/tools';
+
 function Content() {
   return (
     <main className="content">
@@ -5,7 +7,17 @@ function Content() {
       <hr />
       <section>
         <h2>1、实用优秀小工具（在线）</h2>
-        <div>工具表格占位（4列，后续用数据渲染）</div>
+        <div className="tool-grid">
+          {TOOL_LIST.map((tool) => (
+            <div key={tool.url} className="tool-card">
+              <div className="tool-name">
+                {tool.name}
+                {tool.tag && <span className="tool-tag">{tool.tag}</span>}
+              </div>
+              <div className="tool-desc">{tool.desc}</div>
+            </div>
+          ))}
+        </div>
       </section>
       <hr />
       <section>
