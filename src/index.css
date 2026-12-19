@@ -466,3 +466,26 @@ a {
 .hash-input:focus {
   border-color: #1890ff;
 }
+
+/* 键盘提示样式 */
+.keyboard-tips {
+  margin-top: 24px;
+  padding: 12px;
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+  background-color: #fafafa;
+  border-radius: 4px;
+  border: 1px dashed #e8e8e8;
+}
+
+.keyboard-tips kbd {
+  display: inline-block;
+  padding: 2px 6px;
+  font-family: monospace;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.2);
+  color: #333;
+}

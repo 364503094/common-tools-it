@@ -1,4 +1,6 @@
 import { useHashRoute } from '../hooks/useHashRoute';
+import useKeyboardNavigation from '../hooks/useKeyboardNavigation'; // 引入新 Hook
+
 import Home from '../pages/Home';
 import Download from '../pages/Download';
 import Docs from '../pages/Docs';
@@ -34,6 +36,9 @@ function Router({ searchKeyword }: RouterProps) {
   
   // 根据路径找到对应组件，找不到则显示 404
   const PageComponent = ROUTES[path] || NotFound;
+  
+  // 启用键盘导航
+  useKeyboardNavigation();
   
   // Home 页面需要传 searchKeyword，其他页面不需要
   if (path === '/') {
