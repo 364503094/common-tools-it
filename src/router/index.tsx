@@ -7,6 +7,8 @@ import NotFound from '../pages/NotFound';
 import JsonTool from '../pages/JsonTool';
 import Base64Tool from '../pages/Base64Tool';
 import HashTool from '../pages/HashTool'; // 引入新组件
+import UrlTool from '../pages/UrlTool'; // 引入新组件
+
 
 
 
@@ -22,7 +24,9 @@ const ROUTES: Record<string, React.ComponentType<any>> = {
   '/about': About,
   '/tool/json': JsonTool,
   '/tool/base64': Base64Tool,
-  '/tool/hash': HashTool, // 添加路由映射
+  '/tool/hash': HashTool, // 添加加盐加密工具路由映射
+    '/tool/url': UrlTool, // 添加URL编解码工具路由映射
+
 };
 
 function Router({ searchKeyword }: RouterProps) {
