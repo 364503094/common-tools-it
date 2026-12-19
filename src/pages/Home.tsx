@@ -1,6 +1,6 @@
 import { TOOL_LIST } from '../config/tools';
 
-function Content() {
+function Home() {
   return (
     <main className="content">
       <h1>常用工具</h1>
@@ -28,4 +28,4 @@ function Content() {
   );
 }
 
-export default Content;
+export default Home;

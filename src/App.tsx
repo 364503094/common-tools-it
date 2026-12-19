@@ -1,6 +1,6 @@
 import Sidebar from './components/Sidebar';
 import Topbar from './components/Topbar';
-import Content from './components/Content';
+import Router from './router';
 import Footer from './components/Footer';
 
 function App() {
@@ -9,7 +9,7 @@ function App() {
       <Sidebar />
       <div className="main">
         <Topbar />
-        <Content />
+        <Router />
         <Footer />
       </div>
     </div>
