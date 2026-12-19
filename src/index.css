@@ -383,3 +383,48 @@ a {
     width: 100%;
   }
 }
+
+/* Base64 工具页样式 */
+.base64-mode {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.base64-mode .btn {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+}
+
+.base64-tips {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 8px;
+}
+
+.base64-tips h3 {
+  font-size: 15px;
+  color: #52c41a;
+  margin-bottom: 8px;
+}
+
+.base64-tips ul {
+  padding-left: 20px;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.base64-tips li {
+  margin-bottom: 4px;
+}
+
+/* 响应式：手机端模式按钮上下排列 */
+@media (max-width: 768px) {
+  .base64-mode {
+    flex-direction: column;
+  }
+}
