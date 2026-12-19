@@ -8,9 +8,10 @@ import About from '../pages/About';
 import NotFound from '../pages/NotFound';
 import JsonTool from '../pages/JsonTool';
 import Base64Tool from '../pages/Base64Tool';
-import HashTool from '../pages/HashTool'; // 引入新组件
-import UrlTool from '../pages/UrlTool'; // 引入新组件
-import TimestampTool from '../pages/TimestampTool'; // 引入新组件
+import HashTool from '../pages/HashTool'; // 引入哈希加密加盐组件
+import UrlTool from '../pages/UrlTool'; // 引入URL编解码组件
+import TimestampTool from '../pages/TimestampTool'; // 引入时间戳转换组件
+import RegexTool from '../pages/RegexTool'; // 引入正则表达式测试组件
 
 
 
@@ -29,7 +30,8 @@ const ROUTES: Record<string, React.ComponentType<any>> = {
   '/tool/base64': Base64Tool,
   '/tool/hash': HashTool, // 添加加盐加密工具路由映射
   '/tool/url': UrlTool, // 添加URL编解码工具路由映射
-  '/tool/timestamp': TimestampTool, // 添加路由映射
+  '/tool/timestamp': TimestampTool, // 添加时间戳转换工具路由映射
+  '/tool/regex': RegexTool, // 添加正则表达式测试工具路由映射
 };
 
 function Router({ searchKeyword }: RouterProps) {

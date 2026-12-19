@@ -579,3 +579,240 @@ a {
   flex: 1;
   word-break: break-all;
 }
+
+/* 正则工具样式 */
+.regex-templates {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 12px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+}
+
+.regex-templates-label {
+  font-weight: 500;
+  color: #333;
+  margin-right: 8px;
+}
+
+.regex-input-section {
+  margin-bottom: 20px;
+}
+
+.regex-input-group {
+  margin-bottom: 16px;
+}
+
+.regex-input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+.regex-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #d9d9d9;
+}
+
+.regex-slash {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  color: #666;
+  font-size: 16px;
+}
+
+.regex-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  outline: none;
+  color: #333;
+}
+
+.regex-flags {
+  width: 80px;
+  border: none;
+  background: transparent;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  outline: none;
+  color: #1890ff;
+  text-align: right;
+}
+
+.regex-flags-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.regex-flags-section > label {
+  font-weight: 500;
+  color: #333;
+}
+
+.regex-flag-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.regex-flag-item:hover {
+  background-color: #e6f7ff;
+}
+
+.regex-flag-item input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.regex-flag-item span {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  color: #1890ff;
+}
+
+.regex-text-section {
+  margin-bottom: 20px;
+}
+
+.regex-preview-section {
+  margin-bottom: 20px;
+}
+
+.regex-preview {
+  padding: 16px;
+  background-color: #fafafa;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  min-height: 100px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.regex-highlight {
+  background-color: #ffe58f;
+  color: #333;
+  padding: 2px 4px;
+  border-radius: 2px;
+  font-weight: bold;
+}
+
+.regex-match-count {
+  color: #52c41a;
+  font-weight: 500;
+}
+
+.regex-results-section {
+  margin-bottom: 20px;
+}
+
+.regex-results {
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.regex-result-item {
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.regex-result-item:last-child {
+  border-bottom: none;
+}
+
+.regex-result-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.regex-result-index {
+  font-weight: bold;
+  color: #1890ff;
+}
+
+.regex-result-position {
+  color: #666;
+  font-size: 13px;
+  flex: 1;
+}
+
+.regex-result-content {
+  padding: 16px;
+}
+
+.regex-result-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.regex-result-row:last-child {
+  margin-bottom: 0;
+}
+
+.regex-result-label {
+  font-weight: 500;
+  color: #333;
+  min-width: 80px;
+}
+
+.regex-result-value {
+  font-family: 'Courier New', monospace;
+  background-color: #f0f0f0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: #d4380d;
+  word-break: break-all;
+  flex: 1;
+}
+
+.regex-result-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: 1;
+}
+
+.regex-result-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #f0f0f0;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.regex-group-index {
+  font-size: 12px;
+  color: #1890ff;
+  font-weight: bold;
+}
+
+.regex-result-group code {
+  font-family: 'Courier New', monospace;
+  color: #333;
+}
