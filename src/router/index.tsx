@@ -13,7 +13,7 @@ import UrlTool from '../pages/UrlTool'; // 引入URL编解码组件
 import TimestampTool from '../pages/TimestampTool'; // 引入时间戳转换组件
 import RegexTool from '../pages/RegexTool'; // 引入正则表达式测试组件
 import MarkdownTool from '../pages/MarkdownTool'; // 引入Markdown文档编辑器新组件
-
+import QrCodeTool from '../pages/QrCodeTool'; // 引入二维码生成组件
 
 
 interface RouterProps {
@@ -33,6 +33,7 @@ const ROUTES: Record<string, React.ComponentType<any>> = {
   '/tool/timestamp': TimestampTool, // 添加时间戳转换工具路由映射
   '/tool/regex': RegexTool, // 添加正则表达式测试工具路由映射
   '/tool/markdown': MarkdownTool, // 添加Markdown文档编辑器工具路由映射
+  '/tool/qrcode': QrCodeTool, // 添加二维码生成器路由映射
 };
 
 function Router({ searchKeyword }: RouterProps) {
