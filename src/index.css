@@ -1,0 +1,244 @@
+/* 重置默认样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 整体布局：左右结构 */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* 侧边栏：固定宽度，左侧固定 */
+.sidebar {
+  width: 220px;
+  background-color: #fff;
+  border-right: 1px solid #e8e8e8;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+/* 品牌名 */
+.brand {
+  padding: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  border-bottom: 1px solid #e8e8e8;
+  text-align: center;
+}
+
+/* 导航菜单 */
+.nav {
+  padding: 10px 0;
+}
+
+.nav a {
+  display: block;
+  padding: 12px 20px;
+  color: #666;
+  transition: all 0.3s;
+}
+
+.nav a:hover {
+  background-color: #f0f7ff;
+  color: #1890ff;
+}
+
+.nav a.active {
+  background-color: #e6f7ff;
+  color: #1890ff;
+  border-right: 3px solid #1890ff;
+  font-weight: 500;
+}
+
+/* 右侧主体：占满剩余宽度 */
+.main {
+  flex: 1;
+  margin-left: 220px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 顶栏 */
+.topbar {
+  height: 60px;
+  background-color: #fff;
+  border-bottom: 1px solid #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+
+.topbar input {
+  width: 300px;
+  padding: 8px 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.topbar input:focus {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.1);
+}
+
+/* 主内容区 */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.content h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.content h2 {
+  font-size: 18px;
+  margin: 20px 0 12px;
+  color: #555;
+}
+
+.content hr {
+  border: none;
+  border-top: 1px solid #e8e8e8;
+  margin: 20px 0;
+}
+
+/* 工具卡片网格：4列 */
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* 工具卡片 */
+.tool-card {
+  background-color: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tool-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+  border-color: #1890ff;
+}
+
+.tool-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tool-tag {
+  font-size: 12px;
+  padding: 2px 6px;
+  background-color: #ff4d4f;
+  color: #fff;
+  border-radius: 4px;
+  font-weight: normal;
+}
+
+.tool-desc {
+  font-size: 13px;
+  color: #999;
+  line-height: 1.5;
+}
+
+/* 搜索提示 */
+.search-tip {
+  padding: 10px;
+  background-color: #e6f7ff;
+  border: 1px solid #91d5ff;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  color: #1890ff;
+  font-size: 14px;
+}
+
+/* 页脚 */
+.footer {
+  padding: 20px;
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+  border-top: 1px solid #e8e8e8;
+  background-color: #fff;
+}
+
+/* 响应式：平板（<1024px）- 3列 */
+@media (max-width: 1024px) {
+  .tool-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 响应式：手机（<768px）- 侧边栏隐藏 + 2列 */
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s;
+  }
+  
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  
+  .main {
+    margin-left: 0;
+  }
+  
+  .tool-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .topbar input {
+    width: 150px;
+  }
+}
+
+/* 响应式：小手机（<480px）- 1列 */
+@media (max-width: 480px) {
+  .tool-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .topbar input {
+    width: 120px;
+  }
+}

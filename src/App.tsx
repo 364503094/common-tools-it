@@ -5,16 +5,17 @@ import Router from './router';
 import Footer from './components/Footer';
 
 function App() {
-  // 搜索关键词状态
   const [searchKeyword, setSearchKeyword] = useState('');
+  const [sidebarOpen, setSidebarOpen] = useState(false);
 
   return (
     <div className="app">
-      <Sidebar />
+      <Sidebar open={sidebarOpen} />
       <div className="main">
         <Topbar 
           searchKeyword={searchKeyword} 
-          setSearchKeyword={setSearchKeyword} 
+          setSearchKeyword={setSearchKeyword}
+          onMenuClick={() => setSidebarOpen(!sidebarOpen)}
         />
         <Router searchKeyword={searchKeyword} />
         <Footer />

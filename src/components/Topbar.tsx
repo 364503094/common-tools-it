@@ -1,12 +1,15 @@
 interface TopbarProps {
   searchKeyword: string;
   setSearchKeyword: (keyword: string) => void;
+  onMenuClick: () => void;
 }
 
-function Topbar({ searchKeyword, setSearchKeyword }: TopbarProps) {
+function Topbar({ searchKeyword, setSearchKeyword, onMenuClick }: TopbarProps) {
   return (
     <header className="topbar">
-      <div>☰ 菜单按钮</div>
+      <div onClick={onMenuClick} style={{ cursor: 'pointer', fontSize: '20px' }}>
+        ☰
+      </div>
       <div>
         <input
           type="text"
