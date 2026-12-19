@@ -1299,3 +1299,44 @@ a {
   font-size: 14px;
   font-family: 'Courier New', monospace;
 }
+
+/* SQL 高亮视图样式 */
+.sql-highlight-view {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 16px;
+  margin: 0;
+  border-radius: 4px;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow: auto;
+}
+
+.sql-token-keyword {
+  color: #569cd6;
+  font-weight: bold;
+}
+
+.sql-token-string {
+  color: #ce9178;
+}
+
+.sql-token-number {
+  color: #b5cea8;
+}
+
+.sql-token-comment {
+  color: #6a9955;
+  font-style: italic;
+}
+
+.sql-token-operator {
+  color: #d4d4d4;
+}
+
+.sql-token-plain {
+  color: #d4d4d4;
+}
