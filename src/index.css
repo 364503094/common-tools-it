@@ -1340,3 +1340,156 @@ a {
 .sql-token-plain {
   color: #d4d4d4;
 }
+
+/* 文本对比工具样式 */
+.diff-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding: 12px;
+  background-color: #f5f5f5;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.diff-toolbar-label {
+  font-size: 13px;
+  color: #666;
+  margin-right: 4px;
+}
+
+.diff-mode-switch {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.diff-mode-switch button {
+  padding: 5px 14px;
+  border: 1px solid #d9d9d9;
+  background-color: white;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.diff-mode-switch button:first-of-type {
+  border-radius: 4px 0 0 4px;
+}
+
+.diff-mode-switch button:last-of-type {
+  border-radius: 0 4px 4px 0;
+}
+
+.diff-mode-switch button.active {
+  background-color: #1890ff;
+  color: white;
+  border-color: #1890ff;
+}
+
+.diff-options {
+  display: flex;
+  gap: 16px;
+}
+
+.diff-options label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.diff-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.diff-input-container {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.diff-input-panel {
+  flex: 1;
+}
+
+.diff-input-panel .json-textarea {
+  min-height: 200px;
+}
+
+.diff-stats {
+  display: flex;
+  gap: 24px;
+  padding: 10px 16px;
+  background-color: #fafafa;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.diff-stat-added { color: #52c41a; font-weight: 500; }
+.diff-stat-removed { color: #ff4d4f; font-weight: 500; }
+.diff-stat-same { color: #666; }
+
+.diff-result-container {
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.diff-result-body {
+  max-height: 500px;
+  overflow: auto;
+  background-color: #1e1e1e;
+}
+
+/* 内联视图 */
+.diff-inline {
+  margin: 0;
+  padding: 16px;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d4d4d4;
+}
+
+.diff-added { background-color: rgba(82, 196, 26, 0.25); color: #b7eb8f; }
+.diff-removed { background-color: rgba(255, 77, 79, 0.25); color: #ffa39e; text-decoration: line-through; }
+.diff-same { color: #d4d4d4; }
+.diff-empty { background-color: #2a2a2a; }
+
+/* 并排视图 */
+.diff-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.diff-cell {
+  width: 50%;
+  padding: 4px 12px;
+  vertical-align: top;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  border-right: 1px solid #3a3a3a;
+}
+
+.diff-cell:last-child {
+  border-right: none;
+}
+
+@media (max-width: 768px) {
+  .diff-input-container { flex-direction: column; }
+  .diff-actions { margin-left: 0; }
+}
