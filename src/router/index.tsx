@@ -14,7 +14,8 @@ import MarkdownTool from '../pages/MarkdownTool';
 import QrCodeTool from '../pages/QrCodeTool';
 import ColorTool from '../pages/ColorTool';
 import SqlTool from '../pages/SqlTool';
-import DiffTool from '../pages/DiffTool'; // 引入新组件
+import DiffTool from '../pages/DiffTool';
+import ImageBase64Tool from '../pages/ImageBase64Tool'; // 引入新组件
 import NotFound from '../pages/NotFound';
 
 interface RouterProps {
@@ -36,7 +37,8 @@ const ROUTES: Record<string, React.ComponentType<any>> = {
   '/tool/qrcode': QrCodeTool,
   '/tool/color': ColorTool,
   '/tool/sql': SqlTool,
-  '/tool/diff': DiffTool, // 添加路由映射
+  '/tool/diff': DiffTool,
+  '/tool/image-base64': ImageBase64Tool, // 添加路由映射
 };
 
 function Router({ searchKeyword }: RouterProps) {
