@@ -14,4 +14,5 @@ export const TOOL_LIST: ToolItem[] = [
   { name: 'Markdown编辑器', desc: '在线Markdown编辑与预览', url: '#/tool/markdown' },
   { name: '二维码生成', desc: '文本/链接生成二维码', url: '#/tool/qrcode' },
   { name: '颜色转换', desc: 'HEX/RGB/HSL颜色值互转', url: '#/tool/color' },
+  { name: '加盐加密', desc: 'SHA系列加盐哈希加密工具', url: '#/tool/hash', tag: '安全' }, // 新增
 ];

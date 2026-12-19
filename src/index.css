@@ -428,3 +428,41 @@ a {
     flex-direction: column;
   }
 }
+
+/* 加盐加密工具样式 */
+.hash-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.hash-input-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hash-input-row label {
+  font-weight: 500;
+  color: #333;
+}
+
+.hash-textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.hash-input {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.hash-input:focus {
+  border-color: #1890ff;
+}

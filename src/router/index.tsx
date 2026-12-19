@@ -6,6 +6,8 @@ import About from '../pages/About';
 import NotFound from '../pages/NotFound';
 import JsonTool from '../pages/JsonTool';
 import Base64Tool from '../pages/Base64Tool';
+import HashTool from '../pages/HashTool'; // 引入新组件
+
 
 
 interface RouterProps {
@@ -20,6 +22,7 @@ const ROUTES: Record<string, React.ComponentType<any>> = {
   '/about': About,
   '/tool/json': JsonTool,
   '/tool/base64': Base64Tool,
+  '/tool/hash': HashTool, // 添加路由映射
 };
 
 function Router({ searchKeyword }: RouterProps) {
